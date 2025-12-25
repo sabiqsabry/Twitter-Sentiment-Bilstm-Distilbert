@@ -1,0 +1,11 @@
+DistilBERT Fine-tuned Test Set Classification Report
+============================================================
+
+              precision    recall  f1-score   support
+
+    negative       0.65      0.92      0.76        52
+    positive       0.85      0.46      0.59        48
+
+    accuracy                           0.70       100
+   macro avg       0.75      0.69      0.68       100
+weighted avg       0.74      0.70      0.68       100

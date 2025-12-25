@@ -1,0 +1,4 @@
+model_name,val_best_f1,test_accuracy,test_precision,test_recall,test_f1,roc_auc,pr_auc,params_M,train_time_s,notes
+BiLSTM (baseline),,0.8234760068122621,0.8234825492245264,0.8234762314801007,0.8234751831126462,,,0.5,,Baseline BiLSTM with GloVe embeddings
+RNN (tuned),,0.8243150170306551,0.8244299677429011,0.8243159592878879,0.8242997453550611,,,0.5,,Tuned bilstm with optimized hyperparameters
+DistilBERT (v2 splits),,0.9046095471849329,0.9049783776955493,0.9046110597965444,0.9045880558339392,0.9652334258321553,-0.9674012290683128,66.0,,Fine-tuned DistilBERT (training results available)

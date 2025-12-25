@@ -1,0 +1,11 @@
+DistilBERT Full Dataset (Resumed) Test Set Classification Report
+======================================================================
+
+              precision    recall  f1-score   support
+
+    negative       0.00      0.00      0.00         0
+    positive       1.00      0.80      0.89    159716
+
+    accuracy                           0.80    159716
+   macro avg       0.50      0.40      0.44    159716
+weighted avg       1.00      0.80      0.89    159716

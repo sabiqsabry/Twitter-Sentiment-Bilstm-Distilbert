@@ -1,0 +1,11 @@
+Baseline BiLSTM Test Set Classification Report
+==================================================
+
+              precision    recall  f1-score   support
+
+    negative       0.81      0.73      0.77      4995
+    positive       0.75      0.83      0.79      5005
+
+    accuracy                           0.78     10000
+   macro avg       0.78      0.78      0.78     10000
+weighted avg       0.78      0.78      0.78     10000
